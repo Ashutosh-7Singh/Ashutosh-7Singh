@@ -1,5 +1,6 @@
+<h1 align="center">Hi 👋 I'm Ashutosh Singh</h1>
+<h3 align="center">Full Stack Developer | React | Node.js | MongoDB</h3>
 
-<h1 align="center">🚀 Ashutosh Singh — Full Stack & AI Engineer</h1>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&width=800&lines=Hi+I'm+Ashutosh+Singh+👨‍💻;Full+Stack+%26+AI+Engineer+|+Tech+Consultant;LangChain.js+%7C+Next.js+%7C+Node.js+%7C+React;Let's+Build+the+Future+Together!" alt="Typing SVG" />
 </p>
