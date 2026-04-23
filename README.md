@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋 I'm Ashutosh Singh</h1>
-<h3 align="center">Full Stack Developer (3+ Years) | Backend-Focused | Node.js | Distributed & Scalable Systems</h3>
+<h3 align="center">Full Stack Developer (3+ Years) |Distributed & Scalable Systems</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&width=800&lines=Hi+I'm+Ashutosh+Singh+👨‍💻;Full+Stack+Developer+|+Tech+Consultant;Backend+Systems+%7C+Authentication+%7C+Scalable+APIs;Building+Multi-Tenant+SaaS+Platforms;Let's+Build+Future-Ready+Systems!" alt="Typing SVG" />
